@@ -1,0 +1,13 @@
+drug,target,modality,mechanism,stage,note
+Mogamulizumab (承認済),CCR4,抗体,細胞除去(ADCC),Approved,SS/MF承認済
+Denileukin diftitox / Lymphir (承認済),IL2RA (CD25),免疫毒素,細胞除去(毒素融合),Approved 2024,唯一のIL-2受容体標的薬・α鎖
+Vorinostat / Romidepsin (承認済),HDAC,低分子,エピゲノム,Approved,CTCL承認済
+Brentuximab vedotin (承認済),CD30 (TNFRSF8),ADC,細胞傷害ペイロード,Approved,CD30+ CTCL
+Lacutamab / IPH4102,KIR3DL2,抗体,細胞除去(ADCC),Phase 3 / BTD,SS向け最有望新規、Innate Pharma
+Resminostat,HDAC,低分子,エピゲノム,Phase 2b (EMA否定的見解),維持療法、PFS改善もQOL未改善
+Tofacitinib (外用),JAK,低分子,JAK-STAT遮断,Phase 2,早期CTCL外用、MD Anderson
+Ritlecitinib,JAK3/TEC,低分子,JAK-STAT遮断,Phase 2a,Mount Sinai
+Magrolimab,CD47,抗体,貪食促進(don't-eat-me遮断),Phase 1b/2,モガムリズマブ併用
+MB-105,CD5,CAR-T,細胞傷害(細胞療法),Phase 1 / RMAT,CD5+ r/r
+ST-001 nanoFenretinide,(retinoid系),ナノ製剤,アポトーシス誘導,Phase 1a,SciTech
+★ 本仮説: IL2RB degrader,IL2RB (CD122),抗体ベースdegrader (AbTAC/PROTAB),タンパク質分解,計算論的仮説,β鎖・分解・発現非依存探索

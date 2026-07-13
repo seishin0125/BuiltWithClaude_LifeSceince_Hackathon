@@ -1,0 +1,14 @@
+Capability,Claude Science tool / data,What we did,Beyond a basic application
+scRNA-seq integration,scanpy / harmonypy,"5 datasets, 24 samples, 179,880 cells integrated with Harmony under 7GB RAM","Memory-constrained: per-sample QC, slim HVG object, scale-free sparse PCA"
+Public data discovery,MCP: omics-archives (GEO),"Searched + label-verified CTCL/SS datasets, corrected mislabeled samples",Sample-level disease relabeling caught contamination
+Large-file remote access,S3 + HTTP range requests,Extracted only the 2.8GB log_fc layer from a 16.8GB Perturb-seq h5ad,"Byte-range fetch of one HDF5 dataset, never downloading the full file"
+Perturb-seq KO analysis,numpy / connectivity-map,"33,983 perturbations scored for disease-axis reversal vs SS signature","Custom reversal metric (projection + norm), reliability-filtered"
+Druggability / tractability,MCP: clinical-genomics (Open Targets),Modality-wise tractability buckets for candidate genes,Corrected OT membrane miscall against UniProt ground truth
+Protein localization,MCP: genes-ontologies (UniProt),Subcellular location + transmembrane topology per candidate,UniProt as primary source over OT for membrane calls
+PPI network,MCP: protein-annotation (STRING),Co-expression + STRING PPI network of CD4 T disease genes,Integrated experimental PPI with single-cell co-expression
+Systemic expression,MCP: expression (GTEx) + HPA,54-tissue expression of targets and degrader machinery,Tissue-selectivity of E3 ligase RNF149 (blood/lymphoid ~8x)
+Structure retrieval,MCP: structures-interactions (PDB/AlphaFold),7S2S nanobody-IL2RB complex + RNF149 AlphaFold model,"Domain mapping, paratope ID, fold-compatibility test"
+Structural analysis,biotite / tmtools,TM-align of IL2RB vs RNF149 PA domain,Quantitatively rejected an invalid superposition (TM 0.23)
+Antibody prior art,MCP: research-resources (Antibody Registry),Checked RNF149 antibody precedent (32 reagent-only entries),Grounded a 'no usable precedent' claim in a real query
+Literature verification,fetch_article_fulltext (PMC / Semantic Scholar),Retrieved REULR full text + PROTAB abstract to verify citations,Distinguished full-text-verified vs abstract-only in the report
+Interactive demo,Self-contained HTML,"136-target explorer: reversal, downstream, druggability, modality",Runs offline as an artifact; no server needed

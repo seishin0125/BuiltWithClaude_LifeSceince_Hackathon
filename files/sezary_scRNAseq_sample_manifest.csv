@@ -1,0 +1,45 @@
+GEO,GSM,sample_title,source,class,keep_for_analysis
+GSE146586,GSM4396048,Patient 2,CD45+ Immune Cells,SS,True
+GSE146586,GSM4396049,Patient 3,CD45+ Immune Cells,SS,True
+GSE146586,GSM4396050,Patient 4,CD45+ Immune Cells,SS,True
+GSE146586,GSM4396051,Patient 5,CD45+ Immune Cells,SS,True
+GSE146586,GSM4396052,Patient 6,CD45+ Immune Cells,SS,True
+GSE182861,GSM5538785,HC1and2_GEX,Skin tumor,healthy_or_normal,True
+GSE182861,GSM5538786,HC3and4_GEX,Skin tissue,healthy_or_normal,True
+GSE182861,GSM5687767,SZ22_GEX,CTCL PBMCs,SS,True
+GSE182861,GSM5687769,SZ16_GEX,CTCL PBMCs,SS,True
+GSE182861,GSM5687770,SZ29_MF25_GEX_HTO,"CTCL PBMCs, Skin Tumor",SS,True
+GSE182861,GSM5687771,HB1_2_3_GEX_HTO,Healthy PBMCs,healthy_or_normal,True
+GSE182861,GSM5687772,SZ30_GEX,CTCL PBMCs,SS,True
+GSE182861,GSM5687774,SZ22_TCR,CTCL PBMCs,SS,True
+GSE182861,GSM5687775,SZ16_TCR,CTCL PBMCs,SS,True
+GSE182861,GSM5687776,SZ29_MF25_TCR,"CTCL PBMCs, Skin Tumor",SS,True
+GSE182861,GSM5687777,SZ30_TCR,CTCL PBMCs,SS,True
+GSE171811,GSM5234576,HC blood,Peripheral blood,healthy_or_normal,True
+GSE171811,GSM5234577,HC skin,skin biopsy,healthy_or_normal,True
+GSE171811,GSM5234578,SS1 blood,Peripheral blood,SS,True
+GSE171811,GSM5234579,SS1 skin,skin biopsy,SS,True
+GSE171811,GSM5234580,SS2 blood,Peripheral blood,SS,True
+GSE171811,GSM5234581,SS2 skin,skin biopsy,SS,True
+GSE171811,GSM5234582,SS3 blood,Peripheral blood,SS,True
+GSE171811,GSM5234583,SS3 skin,skin biopsy,SS,True
+GSE171811,GSM5234584,SS4 blood,Peripheral blood,SS,True
+GSE171811,GSM5234585,SS4 skin,skin biopsy,SS,True
+GSE171811,GSM5234588,SS5 blood,Peripheral blood,SS,True
+GSE171811,GSM5234589,SS6 blood,Peripheral blood,SS,True
+GSE207679,GSM6307591,SS1-GEX,Peripheral blood of Sezary syndrome,SS,True
+GSE207679,GSM6307592,SS2-GEX,Peripheral blood of Sezary syndrome,SS,True
+GSE207679,GSM6307593,SS3-GEX,Peripheral blood of Sezary syndrome,SS,True
+GSE207679,GSM6307594,SS4-GEX,Peripheral blood of Sezary syndrome,SS,True
+GSE207679,GSM6307598,SS1-VDJ,Peripheral blood of Sezary syndrome,SS,True
+GSE207679,GSM6307599,SS2-VDJ,Peripheral blood of Sezary syndrome,SS,True
+GSE207679,GSM6307600,SS3-VDJ,Peripheral blood of Sezary syndrome,SS,True
+GSE207679,GSM6307601,SS4-VDJ,Peripheral blood of Sezary syndrome,SS,True
+GSE122703,GSM3478791,Patient1_Malignant,PBMC,SS,True
+GSE122703,GSM3478792,Patient1_Nonmalignant,PBMC,healthy_or_normal,True
+GSE124898,GSM3558026,Patient1_Malignant after the patient progressed on the ,PBMC,SS,True
+GSE124898,GSM3558027,Patient1_Nonmalignant after the patient progressed on t,PBMC,healthy_or_normal,True
+GSE124899,GSM3478791,Patient1_Malignant,PBMC,SS,True
+GSE124899,GSM3478792,Patient1_Nonmalignant,PBMC,healthy_or_normal,True
+GSE124899,GSM3558026,Patient1_Malignant after the patient progressed on the ,PBMC,SS,True
+GSE124899,GSM3558027,Patient1_Nonmalignant after the patient progressed on t,PBMC,healthy_or_normal,True
